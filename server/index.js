@@ -5,37 +5,71 @@ require("dotenv").config();
 
 const app = express();
 app.use(cors());
-app.use(express.json()); // IMPORTANT for POST requests
+app.use(express.json());
 
-// 🔥 TEST CHAT ROUTE
-const College = require("./models/College"); // Ensure this path is correct
+// Connect MongoDB
+mongoose
+  .connect(process.env.MONGO_URI, {
+    useNewUrlParser: true,
+    useUnifiedTopology: true,
+  })
+  .then(() => console.log("MongoDB connected"))
+  .catch((err) => console.error("MongoDB connection error:", err));
 
+const College = require("./models/College");
+
+// Chat endpoint
 app.post("/api/chat", async (req, res) => {
-  console.log("📩 Received question:", req.body);
-
   const { question } = req.body;
-  if (!question) return res.json({ answer: "Please provide a question." });
+  if (!question) return res.json({ answer: "Please ask a valid question." });
 
-  const matches = await College.find({
-    $or: [
-      { name: new RegExp(question, "i") },
-      { city: new RegExp(question, "i") },
-      { state: new RegExp(question, "i") },
-    ],
-  });
+  const q = question.toLowerCase().trim();
 
-  console.log("📌 Query result:", matches);
+  try {
+    // 1. Search by city
+    if (q.includes("in ")) {
+      const city = q.split("in ")[1].trim();
+      const colleges = await College.find({ city: { $regex: city, $options: "i" } });
 
-  if (!matches.length) return res.json({ answer: "No colleges found." });
+      if (colleges.length) {
+        const answer =
+          `Colleges in ${city}:\n` +
+          colleges.map(c => `${c.name} (Rank ${c.rank}, Fees: ₹${c.fees})`).join("\n");
+        return res.json({ answer });
+      }
+    }
 
-  res.json({
-    answer: matches.map((c) => `${c.name} - ${c.city}`).join(", "),
-  });
+    // 2. Search by college name
+    const college = await College.findOne({ name: { $regex: q, $options: "i" } });
+    if (college) {
+      const answer =
+        `${college.name} is located in ${college.city}, ${college.state}.\n` +
+        `Rank: ${college.rank}\n` +
+        `Fees: ₹${college.fees}\n` +
+        `Courses: ${college.courses.join(", ")}\n` +
+        `Exams: ${college.exams.join(", ")}`;
+      return res.json({ answer });
+    }
+
+    // 3. Search by exam
+   const byExam = await College.find({ exams: { $regex: q, $options: "i" } });
+if (byExam.length) {
+  const answer =
+    `Colleges accepting **${q.toUpperCase()}**:\n\n` +
+    byExam.map(c => `• ${c.name} — ${c.city}, ${c.state} (Rank: ${c.rank}, Fees: ₹${c.fees})`).join("\n");
+
+  return res.json({ answer });
+}
+
+
+    // 4. Default fallback
+    return res.json({ answer: "I couldn’t find matching colleges. Try asking by city, name or exam." });
+
+  } catch (err) {
+    console.error("Chat error:", err);
+    res.status(500).json({ error: err.message });
+  }
 });
 
-
-
-// Server
-app.listen(5000, () => {
-  console.log("Server running at http://localhost:5000");
-});
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));

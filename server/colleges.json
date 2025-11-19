@@ -4,29 +4,1817 @@
     "city": "Mumbai",
     "state": "Maharashtra",
     "rank": 1,
-    "fees": 250000,
-    "exams": ["JEE Advanced"],
+    "fees": "₹2,25,000",
     "courses": ["B.Tech", "M.Tech", "PhD"],
-    "website": "http://www.iitb.ac.in"
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitb.ac.in"
   },
   {
-    "name": "Delhi University",
-    "city": "Delhi",
+    "name": "IIT Delhi",
+    "city": "New Delhi",
     "state": "Delhi",
-    "rank": 10,
-    "fees": 60000,
-    "exams": ["CUET"],
-    "courses": ["BA", "BSc", "BCom", "MA", "PhD"],
-    "website": "http://www.du.ac.in"
+    "rank": 2,
+    "fees": "₹2,20,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://home.iitd.ac.in"
   },
+  {
+    "name": "IIT Madras",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 3,
+    "fees": "₹2,10,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitm.ac.in"
+  },
+  {
+    "name": "IIT Kanpur",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "rank": 4,
+    "fees": "₹2,00,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitk.ac.in"
+  },
+  {
+    "name": "IIT Kharagpur",
+    "city": "Kharagpur",
+    "state": "West Bengal",
+    "rank": 5,
+    "fees": "₹2,15,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitkgp.ac.in"
+  },
+  {
+    "name": "IIT Roorkee",
+    "city": "Roorkee",
+    "state": "Uttarakhand",
+    "rank": 6,
+    "fees": "₹2,00,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitr.ac.in"
+  },
+  {
+    "name": "IIT Guwahati",
+    "city": "Guwahati",
+    "state": "Assam",
+    "rank": 7,
+    "fees": "₹1,90,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitg.ac.in"
+  },
+  {
+    "name": "IIT Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 8,
+    "fees": "₹2,25,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iith.ac.in"
+  },
+  {
+    "name": "IIT Indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "rank": 9,
+    "fees": "₹2,00,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iiti.ac.in"
+  },
+  {
+    "name": "IIT BHU Varanasi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "rank": 10,
+    "fees": "₹2,10,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitbhu.ac.in"
+  },
+  {
+    "name": "IIT Dhanbad (ISM)",
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "rank": 11,
+    "fees": "₹1,90,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitism.ac.in"
+  },
+  {
+    "name": "IIT Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "rank": 12,
+    "fees": "₹2,00,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitbbs.ac.in"
+  },
+  {
+    "name": "IIT Gandhinagar",
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "rank": 13,
+    "fees": "₹1,95,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitgn.ac.in"
+  },
+  {
+    "name": "IIT Ropar",
+    "city": "Rupnagar",
+    "state": "Punjab",
+    "rank": 14,
+    "fees": "₹1,80,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitrpr.ac.in"
+  },
+  {
+    "name": "IIT Patna",
+    "city": "Patna",
+    "state": "Bihar",
+    "rank": 15,
+    "fees": "₹1,85,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitp.ac.in"
+  },
+  {
+    "name": "IIT Jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "rank": 16,
+    "fees": "₹1,95,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitj.ac.in"
+  },
+  {
+    "name": "IIT Mandi",
+    "city": "Mandi",
+    "state": "Himachal Pradesh",
+    "rank": 17,
+    "fees": "₹1,80,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitmandi.ac.in"
+  },
+  {
+    "name": "IIT Bhilai",
+    "city": "Bhilai",
+    "state": "Chhattisgarh",
+    "rank": 18,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitbhilai.ac.in"
+  },
+  {
+    "name": "IIT Goa",
+    "city": "Ponda",
+    "state": "Goa",
+    "rank": 19,
+    "fees": "₹1,80,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://iitgoa.ac.in"
+  },
+  {
+    "name": "IIT Jammu",
+    "city": "Jammu",
+    "state": "Jammu & Kashmir",
+    "rank": 20,
+    "fees": "₹1,75,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitjammu.ac.in"
+  }  ,
+  {
+    "name": "IIT Palakkad",
+    "city": "Palakkad",
+    "state": "Kerala",
+    "rank": 21,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitpkd.ac.in"
+  },
+  {
+    "name": "IIT Tirupati",
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "rank": 22,
+    "fees": "₹1,75,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iittp.ac.in"
+  },
+  {
+    "name": "IIT Dharwad",
+    "city": "Dharwad",
+    "state": "Karnataka",
+    "rank": 23,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Advanced"],
+    "website": "https://www.iitdh.ac.in"
+  },
+
+  {
+    "name": "NIT Trichy",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "rank": 24,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitt.edu"
+  },
+  {
+    "name": "NIT Surathkal",
+    "city": "Mangalore",
+    "state": "Karnataka",
+    "rank": 25,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitk.ac.in"
+  },
+  {
+    "name": "NIT Warangal",
+    "city": "Warangal",
+    "state": "Telangana",
+    "rank": 26,
+    "fees": "₹1,50,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitw.ac.in"
+  },
+  {
+    "name": "NIT Rourkela",
+    "city": "Rourkela",
+    "state": "Odisha",
+    "rank": 27,
+    "fees": "₹1,55,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitrkl.ac.in"
+  },
+  {
+    "name": "NIT Calicut",
+    "city": "Calicut",
+    "state": "Kerala",
+    "rank": 28,
+    "fees": "₹1,40,000",
+    "courses": ["B.Tech", "M.Tech", "MCA", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitc.ac.in"
+  },
+  {
+    "name": "NIT Jaipur (MNIT)",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rank": 29,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.mnit.ac.in"
+  },
+  {
+    "name": "NIT Kurukshetra",
+    "city": "Kurukshetra",
+    "state": "Haryana",
+    "rank": 30,
+    "fees": "₹1,45,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitkkr.ac.in"
+  }  ,
+  {
+    "name": "NIT Durgapur",
+    "city": "Durgapur",
+    "state": "West Bengal",
+    "rank": 31,
+    "fees": "₹1,30,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitdgp.ac.in"
+  },
+  {
+    "name": "NIT Silchar",
+    "city": "Silchar",
+    "state": "Assam",
+    "rank": 32,
+    "fees": "₹1,25,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nits.ac.in"
+  },
+  {
+    "name": "NIT Hamirpur",
+    "city": "Hamirpur",
+    "state": "Himachal Pradesh",
+    "rank": 33,
+    "fees": "₹1,35,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nith.ac.in"
+  },
+  {
+    "name": "NIT Meghalaya",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "rank": 34,
+    "fees": "₹1,30,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitm.ac.in"
+  },
+  {
+    "name": "NIT Agartala",
+    "city": "Agartala",
+    "state": "Tripura",
+    "rank": 35,
+    "fees": "₹1,20,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nita.ac.in"
+  },
+  {
+    "name": "NIT Srinagar",
+    "city": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "rank": 36,
+    "fees": "₹1,45,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "https://www.nitsri.ac.in"
+  },
+  {
+    "name": "NIT Goa",
+    "city": "Ponda",
+    "state": "Goa",
+    "rank": 37,
+    "fees": "₹1,50,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "http://www.nitgoa.ac.in"
+  },
+  {
+    "name": "NIT Manipur",
+    "city": "Imphal",
+    "state": "Manipur",
+    "rank": 38,
+    "fees": "₹1,10,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main", "GATE"],
+    "website": "http://www.nitmanipur.ac.in"
+  },
+  {
+    "name": "NIT Mizoram",
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "rank": 39,
+    "fees": "₹1,25,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "http://www.nitmz.ac.in"
+  },
+  {
+    "name": "NIT Nagaland",
+    "city": "Dimapur",
+    "state": "Nagaland",
+    "rank": 40,
+    "fees": "₹95,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://nitnagaland.ac.in"
+  },
+  {
+    "name": "NIT Arunachal Pradesh",
+    "city": "Yupia",
+    "state": "Arunachal Pradesh",
+    "rank": 41,
+    "fees": "₹1,00,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.nitap.ac.in"
+  },
+  {
+    "name": "NIT Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 42,
+    "fees": "₹1,40,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://nitdelhi.ac.in"
+  },
+  {
+    "name": "NIT Puducherry",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "rank": 43,
+    "fees": "₹1,10,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.nitpy.ac.in"
+  },
+  {
+    "name": "NIT Uttarakhand",
+    "city": "Srinagar",
+    "state": "Uttarakhand",
+    "rank": 44,
+    "fees": "₹1,20,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://nituk.ac.in"
+  },
+  {
+    "name": "NIT Sikkim",
+    "city": "Ravangla",
+    "state": "Sikkim",
+    "rank": 45,
+    "fees": "₹90,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://nitsikkim.ac.in"
+  }  ,
+  {
+    "name": "IIIT Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 46,
+    "fees": "₹3,50,000",
+    "courses": ["B.Tech", "M.Tech", "MS"],
+    "exams": ["JEE Main", "DASA"],
+    "website": "https://www.iiit.ac.in"
+  },
+  {
+    "name": "IIIT Bangalore",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 47,
+    "fees": "₹3,20,000",
+    "courses": ["B.Tech", "M.Tech", "MS"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitb.ac.in"
+  },
+  {
+    "name": "IIIT Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 48,
+    "fees": "₹2,65,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitd.ac.in"
+  },
+  {
+    "name": "IIIT Allahabad",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "rank": 49,
+    "fees": "₹1,90,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiita.ac.in"
+  },
+  {
+    "name": "IIIT Gwalior",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "rank": 50,
+    "fees": "₹1,75,000",
+    "courses": ["B.Tech", "M.Tech", "MBA"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitm.ac.in"
+  },
+  {
+    "name": "IIIT Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 51,
+    "fees": "₹1,75,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://iiitp.ac.in"
+  },
+  {
+    "name": "IIIT Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rank": 52,
+    "fees": "₹1,85,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitl.ac.in"
+  },
+  {
+    "name": "IIIT Jabalpur",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "rank": 53,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech", "PhD"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitdmj.ac.in"
+  },
+  {
+    "name": "IIIT Kancheepuram",
+    "city": "Kancheepuram",
+    "state": "Tamil Nadu",
+    "rank": 54,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitdm.ac.in"
+  },
+  {
+    "name": "IIIT Vadodara",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "rank": 55,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitvadodara.ac.in"
+  },
+  {
+    "name": "IIIT Kota",
+    "city": "Kota",
+    "state": "Rajasthan",
+    "rank": 56,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://iiitkota.ac.in"
+  },
+  {
+    "name": "IIIT Kottayam",
+    "city": "Kottayam",
+    "state": "Kerala",
+    "rank": 57,
+    "fees": "₹1,65,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.iiitkottayam.ac.in"
+  },
+  {
+    "name": "IIIT Dharwad",
+    "city": "Dharwad",
+    "state": "Karnataka",
+    "rank": 58,
+    "fees": "₹1,50,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://iiitdwd.ac.in"
+  },
+  {
+    "name": "IIIT Bhagalpur",
+    "city": "Bhagalpur",
+    "state": "Bihar",
+    "rank": 59,
+    "fees": "₹1,40,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "http://www.iiitbh.ac.in"
+  },
+  {
+    "name": "IIIT Raichur",
+    "city": "Raichur",
+    "state": "Karnataka",
+    "rank": 60,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://iiitr.ac.in"
+  }  ,
   {
     "name": "BITS Pilani",
     "city": "Pilani",
     "state": "Rajasthan",
-    "rank": 15,
-    "fees": 400000,
+    "rank": 61,
+    "fees": "₹4,50,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
     "exams": ["BITSAT"],
-    "courses": ["B.Tech", "M.Tech", "MBA"],
     "website": "https://www.bits-pilani.ac.in"
+  },
+  {
+    "name": "BITS Goa",
+    "city": "Goa",
+    "state": "Goa",
+    "rank": 62,
+    "fees": "₹4,25,000",
+    "courses": ["B.Tech", "M.Tech", "MBA", "PhD"],
+    "exams": ["BITSAT"],
+    "website": "https://www.bits-pilani.ac.in/goa"
+  },
+  {
+    "name": "BITS Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 63,
+    "fees": "₹4,20,000",
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "exams": ["BITSAT"],
+    "website": "https://www.bits-pilani.ac.in/hyderabad"
+  },
+  {
+    "name": "VIT Vellore",
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "rank": 64,
+    "fees": "₹1,90,000",
+    "courses": ["B.Tech", "M.Tech", "MBA"],
+    "exams": ["VITEEE"],
+    "website": "https://www.vit.ac.in"
+  },
+  {
+    "name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 65,
+    "fees": "₹2,50,000",
+    "courses": ["B.Tech", "M.Tech", "MBBS"],
+    "exams": ["SRMJEEE"],
+    "website": "https://www.srmist.edu.in"
+  },
+  {
+    "name": "MIT World Peace University",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 66,
+    "fees": "₹2,20,000",
+    "courses": ["B.Tech", "M.Tech", "MBA"],
+    "exams": ["JEE Main", "MHT CET"],
+    "website": "https://mitwpu.edu.in"
+  },
+  {
+    "name": "Amity University",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "rank": 67,
+    "fees": "₹3,50,000",
+    "courses": ["B.Tech", "MBA", "BBA", "BA"],
+    "exams": ["AmityJEE", "JEE Main"],
+    "website": "https://amity.edu"
+  },
+  {
+    "name": "Manipal Institute of Technology",
+    "city": "Manipal",
+    "state": "Karnataka",
+    "rank": 68,
+    "fees": "₹3,00,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["MET"],
+    "website": "https://manipal.edu/mit.html"
+  },
+  {
+    "name": "PES University",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 69,
+    "fees": "₹3,20,000",
+    "courses": ["B.Tech", "M.Tech", "MBA"],
+    "exams": ["PESSAT", "KCET"],
+    "website": "https://pes.edu"
+  },
+  {
+    "name": "Symbiosis Institute of Technology",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 70,
+    "fees": "₹3,00,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main", "SITEEE"],
+    "website": "https://www.sitpune.edu.in"
+  },
+  {
+    "name": "Chandigarh University",
+    "city": "Mohali",
+    "state": "Punjab",
+    "rank": 71,
+    "fees": "₹1,80,000",
+    "courses": ["B.Tech", "MBA", "LAW", "BSc"],
+    "exams": ["CUCET", "JEE Main"],
+    "website": "https://www.cuchd.in"
+  },
+  {
+    "name": "Lovely Professional University",
+    "city": "Phagwara",
+    "state": "Punjab",
+    "rank": 72,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech", "MBA", "Pharmacy"],
+    "exams": ["LPUNEST", "JEE Main"],
+    "website": "https://www.lpu.in"
+  },
+  {
+    "name": "Graphic Era University",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "rank": 73,
+    "fees": "₹1,55,000",
+    "courses": ["B.Tech", "MBA"],
+    "exams": ["JEE Main", "CUET"],
+    "website": "https://geu.ac.in"
+  },
+  {
+    "name": "Kalinga Institute of Industrial Technology (KIIT)",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "rank": 74,
+    "fees": "₹3,50,000",
+    "courses": ["B.Tech", "M.Tech", "Medical"],
+    "exams": ["KIITEE"],
+    "website": "https://kiit.ac.in"
+  },
+  {
+    "name": "SASTRA University",
+    "city": "Thanjavur",
+    "state": "Tamil Nadu",
+    "rank": 75,
+    "fees": "₹1,20,000",
+    "courses": ["B.Tech", "M.Tech", "BSc"],
+    "exams": ["JEE Main"],
+    "website": "https://www.sastra.edu"
+  },
+  {
+    "name": "Jain University",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 76,
+    "fees": "₹1,80,000",
+    "courses": ["B.Tech", "MBA", "BCA"],
+    "exams": ["JEE Main", "Uni-GAUGE"],
+    "website": "https://www.jainuniversity.ac.in"
+  },
+  {
+    "name": "Reva University",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 77,
+    "fees": "₹1,70,000",
+    "courses": ["B.Tech", "MBA"],
+    "exams": ["KCET", "COMEDK"],
+    "website": "https://www.reva.edu.in"
+  },
+  {
+    "name": "Thapar Institute of Engineering and Technology",
+    "city": "Patiala",
+    "state": "Punjab",
+    "rank": 78,
+    "fees": "₹3,20,000",
+    "courses": ["B.Tech", "M.Tech", "MBA"],
+    "exams": ["JEE Main"],
+    "website": "https://www.thapar.edu"
+  },
+  {
+    "name": "Birla Institute of Technology Mesra",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "rank": 79,
+    "fees": "₹2,90,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://www.bitmesra.ac.in"
+  },
+  {
+    "name": "Dayananda Sagar College of Engineering",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 80,
+    "fees": "₹2,00,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["KCET", "COMEDK"],
+    "website": "https://www.dsce.edu.in"
+  }  ,
+  {
+    "name": "University of Delhi (DU)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 81,
+    "fees": "₹25,000",
+    "courses": ["BA", "BSc", "BCom", "MA", "MSc"],
+    "exams": ["CUET"],
+    "website": "http://www.du.ac.in"
+  },
+  {
+    "name": "Jawaharlal Nehru University (JNU)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 82,
+    "fees": "₹12,000",
+    "courses": ["BA", "MA", "PhD"],
+    "exams": ["CUET PG"],
+    "website": "https://www.jnu.ac.in"
+  },
+  {
+    "name": "Banaras Hindu University (BHU)",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "rank": 83,
+    "fees": "₹30,000",
+    "courses": ["BSc", "MBBS", "BA", "BTech"],
+    "exams": ["CUET", "NEET", "JEE Main"],
+    "website": "https://www.bhu.ac.in"
+  },
+  {
+    "name": "Jadavpur University",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rank": 84,
+    "fees": "₹2,500",
+    "courses": ["B.Tech", "M.Tech", "Arts", "Science"],
+    "exams": ["WBJEE", "GATE"],
+    "website": "http://www.jaduniv.edu.in"
+  },
+  {
+    "name": "Savitribai Phule Pune University",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 85,
+    "fees": "₹20,000",
+    "courses": ["BA", "BBA", "BSc", "MBA"],
+    "exams": ["CUET", "MAH CET"],
+    "website": "http://www.unipune.ac.in"
+  },
+  {
+    "name": "Osmania University",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 86,
+    "fees": "₹25,000",
+    "courses": ["BA", "BSc", "MBA"],
+    "exams": ["OUCET", "TS EAMCET"],
+    "website": "https://www.osmania.ac.in"
+  },
+  {
+    "name": "University of Calcutta",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rank": 87,
+    "fees": "₹15,000",
+    "courses": ["BA", "BSc", "Law"],
+    "exams": ["CUET"],
+    "website": "https://www.caluniv.ac.in"
+  },
+  {
+    "name": "University of Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 88,
+    "fees": "₹35,000",
+    "courses": ["BA", "BCom", "BSc", "Law"],
+    "exams": ["CUET"],
+    "website": "https://mu.ac.in"
+  },
+  {
+    "name": "Aligarh Muslim University (AMU)",
+    "city": "Aligarh",
+    "state": "Uttar Pradesh",
+    "rank": 89,
+    "fees": "₹28,000",
+    "courses": ["BA", "BSc", "BTech", "Medical"],
+    "exams": ["CUET", "NEET", "JEE Main"],
+    "website": "https://www.amu.ac.in"
+  },
+  {
+    "name": "University of Hyderabad (HCU)",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 90,
+    "fees": "₹18,000",
+    "courses": ["MA", "MSc", "PhD"],
+    "exams": ["CUET PG"],
+    "website": "https://uohyd.ac.in"
+  },
+  {
+    "name": "Christ University",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 91,
+    "fees": "₹1,65,000",
+    "courses": ["BBA", "BCom", "Arts", "MBA", "B.Tech"],
+    "exams": ["CUET", "Christ Entrance"],
+    "website": "https://christuniversity.in"
+  },
+  {
+    "name": "Jamia Millia Islamia (JMI)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 92,
+    "fees": "₹20,000",
+    "courses": ["BA", "B.Tech", "MBA"],
+    "exams": ["CUET", "JEE Main", "NEET"],
+    "website": "https://www.jmi.ac.in"
+  },
+  {
+    "name": "Panjab University",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "rank": 93,
+    "fees": "₹12,000",
+    "courses": ["BA", "BSc", "BBA"],
+    "exams": ["PU CET"],
+    "website": "https://puchd.ac.in"
+  },
+  {
+    "name": "Guru Gobind Singh Indraprastha University (IPU)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 94,
+    "fees": "₹85,000",
+    "courses": ["B.Tech", "BBA", "Law"],
+    "exams": ["IPU CET", "JEE Main"],
+    "website": "http://www.ipu.ac.in"
+  },
+  {
+    "name": "MS University Baroda",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "rank": 95,
+    "fees": "₹10,000",
+    "courses": ["BA", "BSc", "Law"],
+    "exams": ["GUJCET", "CUET"],
+    "website": "https://msubaroda.ac.in"
+  },
+  {
+    "name": "University of Madras",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 96,
+    "fees": "₹15,000",
+    "courses": ["Arts", "Science", "Commerce"],
+    "exams": ["CUET"],
+    "website": "https://www.unom.ac.in"
+  },
+  {
+    "name": "Madras Christian College (MCC)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 97,
+    "fees": "₹70,000",
+    "courses": ["BSc", "BA", "BCom"],
+    "exams": ["CUET"],
+    "website": "https://www.mcc.edu.in"
+  },
+  {
+    "name": "St. Xavier's College Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 98,
+    "fees": "₹85,000",
+    "courses": ["BA", "BCom", "BMS"],
+    "exams": ["College Entrance"],
+    "website": "https://xaviers.ac"
+  },
+  {
+    "name": "Fergusson College",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 99,
+    "fees": "₹35,000",
+    "courses": ["BSc", "BA"],
+    "exams": ["MH CET"],
+    "website": "https://fergusson.edu"
+  },
+  {
+    "name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 100,
+    "fees": "₹40,000",
+    "courses": ["BSc", "BA"],
+    "exams": ["CUET"],
+    "website": "https://loyolacollege.edu"
+  }  ,
+  {
+    "name": "AIIMS Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 101,
+    "fees": "₹50,000",
+    "courses": ["MBBS", "MD", "MS", "Nursing"],
+    "exams": ["NEET"],
+    "website": "https://www.aiims.edu"
+  },
+  {
+    "name": "Christian Medical College (CMC)",
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "rank": 102,
+    "fees": "₹48,000",
+    "courses": ["MBBS", "MD", "MS"],
+    "exams": ["NEET"],
+    "website": "https://www.cmch-vellore.edu"
+  },
+  {
+    "name": "Kasturba Medical College (KMC) Manipal",
+    "city": "Manipal",
+    "state": "Karnataka",
+    "rank": 103,
+    "fees": "₹17,50,000",
+    "courses": ["MBBS", "MD", "MS"],
+    "exams": ["NEET"],
+    "website": "https://manipal.edu/kmc"
+  },
+  {
+    "name": "JIPMER Puducherry",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "rank": 104,
+    "fees": "₹35,000",
+    "courses": ["MBBS", "MD", "MS"],
+    "exams": ["NEET"],
+    "website": "https://jipmer.edu.in"
+  },
+  {
+    "name": "Armed Forces Medical College (AFMC)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 105,
+    "fees": "₹60,000",
+    "courses": ["MBBS", "Nursing"],
+    "exams": ["NEET"],
+    "website": "https://www.afmc.nic.in"
+  },
+  {
+    "name": "AIIMS Bhopal",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "rank": 106,
+    "fees": "₹55,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://aiimsbhopal.edu.in"
+  },
+  {
+    "name": "AIIMS Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "rank": 107,
+    "fees": "₹52,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://aiimsbhubaneswar.edu.in"
+  },
+  {
+    "name": "AIIMS Jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "rank": 108,
+    "fees": "₹50,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://www.aiimsjodhpur.edu.in"
+  },
+  {
+    "name": "AIIMS Patna",
+    "city": "Patna",
+    "state": "Bihar",
+    "rank": 109,
+    "fees": "₹45,000",
+    "courses": ["MBBS"],
+    "exams": ["NEET"],
+    "website": "https://aiimspatna.edu.in"
+  },
+  {
+    "name": "AIIMS Rishikesh",
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "rank": 110,
+    "fees": "₹50,000",
+    "courses": ["MBBS"],
+    "exams": ["NEET"],
+    "website": "https://aiimsrishikesh.edu.in"
+  },
+  {
+    "name": "King George’s Medical University (KGMU)",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rank": 111,
+    "fees": "₹1,05,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://kgmu.org"
+  },
+  {
+    "name": "Grant Medical College",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 112,
+    "fees": "₹95,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://ggmcjjh.com"
+  },
+  {
+    "name": "Maulana Azad Medical College (MAMC)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 113,
+    "fees": "₹10,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://mamc.ac.in"
+  },
+  {
+    "name": "Seth GS Medical College",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 114,
+    "fees": "₹85,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://sgsmc.edu"
+  },
+  {
+    "name": "CMC Ludhiana",
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "rank": 115,
+    "fees": "₹3,50,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://www.cmcludhiana.in"
+  },
+  {
+    "name": "KIMS Bhubaneshwar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "rank": 116,
+    "fees": "₹17,00,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://kims.ac.in"
+  },
+  {
+    "name": "St. Johns Medical College",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 117,
+    "fees": "₹7,50,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://www.stjohns.in"
+  },
+  {
+    "name": "Government Medical College & Hospital Chandigarh",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "rank": 118,
+    "fees": "₹75,000",
+    "courses": ["MBBS"],
+    "exams": ["NEET"],
+    "website": "http://gmch.gov.in"
+  },
+  {
+    "name": "Rajiv Gandhi Institute of Medical Sciences",
+    "city": "Kadapa",
+    "state": "Andhra Pradesh",
+    "rank": 119,
+    "fees": "₹45,000",
+    "courses": ["MBBS"],
+    "exams": ["NEET"],
+    "website": "https://rimsap.in"
+  },
+  {
+    "name": "BJ Medical College",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rank": 120,
+    "fees": "₹60,000",
+    "courses": ["MBBS", "MD"],
+    "exams": ["NEET"],
+    "website": "https://bjmcabd.edu.in"
+  }  ,
+  {
+    "name": "IIM Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rank": 131,
+    "fees": "₹24,50,000",
+    "courses": ["MBA", "PGP", "PhD"],
+    "exams": ["CAT"],
+    "website": "https://www.iima.ac.in"
+  },
+  {
+    "name": "IIM Bangalore",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 132,
+    "fees": "₹24,00,000",
+    "courses": ["MBA", "PGP", "PhD"],
+    "exams": ["CAT"],
+    "website": "https://www.iimb.ac.in"
+  },
+  {
+    "name": "IIM Calcutta",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rank": 133,
+    "fees": "₹23,50,000",
+    "courses": ["MBA", "PGP", "PhD"],
+    "exams": ["CAT"],
+    "website": "https://www.iimcal.ac.in"
+  },
+  {
+    "name": "IIM Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rank": 134,
+    "fees": "₹22,00,000",
+    "courses": ["MBA", "PGP"],
+    "exams": ["CAT"],
+    "website": "https://www.iiml.ac.in"
+  },
+  {
+    "name": "IIM Kozhikode",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "rank": 135,
+    "fees": "₹20,50,000",
+    "courses": ["MBA", "PGP"],
+    "exams": ["CAT"],
+    "website": "https://www.iimk.ac.in"
+  },
+  {
+    "name": "IIM Indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "rank": 136,
+    "fees": "₹21,00,000",
+    "courses": ["MBA", "PGP", "IPM"],
+    "exams": ["CAT"],
+    "website": "https://www.iimidr.ac.in"
+  },
+  {
+    "name": "IIM Shillong",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "rank": 137,
+    "fees": "₹18,00,000",
+    "courses": ["MBA"],
+    "exams": ["CAT"],
+    "website": "https://www.iimshillong.ac.in"
+  },
+  {
+    "name": "XLRI Jamshedpur",
+    "city": "Jamshedpur",
+    "state": "Jharkhand",
+    "rank": 138,
+    "fees": "₹22,00,000",
+    "courses": ["MBA", "PGDM"],
+    "exams": ["XAT"],
+    "website": "https://www.xlri.ac.in"
+  },
+  {
+    "name": "SP Jain Institute of Management and Research (SPJIMR)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 139,
+    "fees": "₹23,00,000",
+    "courses": ["MBA", "PGDM"],
+    "exams": ["CAT", "XAT"],
+    "website": "https://www.spjimr.org"
+  },
+  {
+    "name": "Symbiosis Institute of Business Management (SIBM Pune)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 140,
+    "fees": "₹22,50,000",
+    "courses": ["MBA"],
+    "exams": ["SNAP"],
+    "website": "https://www.sibm.edu"
+  },
+  {
+    "name": "Narsee Monjee Institute of Management Studies (NMIMS)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 141,
+    "fees": "₹21,00,000",
+    "courses": ["MBA"],
+    "exams": ["NMAT"],
+    "website": "https://www.nmims.edu"
+  },
+  {
+    "name": "Indian School of Business (ISB Hyderabad)",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 142,
+    "fees": "₹36,00,000",
+    "courses": ["MBA", "PGP"],
+    "exams": ["GMAT", "GRE"],
+    "website": "https://www.isb.edu"
+  },
+  {
+    "name": "Great Lakes Institute of Management",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 143,
+    "fees": "₹20,50,000",
+    "courses": ["MBA"],
+    "exams": ["CAT", "XAT", "GMAT"],
+    "website": "https://www.greatlakes.edu.in"
+  },
+  {
+    "name": "Indian Institute of Foreign Trade (IIFT Delhi)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 144,
+    "fees": "₹21,00,000",
+    "courses": ["MBA", "IB"],
+    "exams": ["CAT"],
+    "website": "https://www.iift.ac.in"
+  },
+  {
+    "name": "FMS Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 145,
+    "fees": "₹2,00,000",
+    "courses": ["MBA"],
+    "exams": ["CAT"],
+    "website": "https://www.fms.edu"
+  },
+  {
+    "name": "IIM Udaipur",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "rank": 146,
+    "fees": "₹19,50,000",
+    "courses": ["MBA"],
+    "exams": ["CAT"],
+    "website": "https://www.iimu.ac.in"
+  },
+  {
+    "name": "IIM Rohtak",
+    "city": "Rohtak",
+    "state": "Haryana",
+    "rank": 147,
+    "fees": "₹17,50,000",
+    "courses": ["MBA"],
+    "exams": ["CAT"],
+    "website": "https://www.iimrohtak.ac.in"
+  },
+  {
+    "name": "IIM Ranchi",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "rank": 148,
+    "fees": "₹17,00,000",
+    "courses": ["MBA", "PGP"],
+    "exams": ["CAT"],
+    "website": "https://www.iimranchi.ac.in"
+  },
+  {
+    "name": "IIM Jammu",
+    "city": "Jammu",
+    "state": "Jammu & Kashmir",
+    "rank": 149,
+    "fees": "₹16,00,000",
+    "courses": ["MBA"],
+    "exams": ["CAT"],
+    "website": "https://www.iimj.ac.in"
+  },
+  {
+    "name": "IIM Sambalpur",
+    "city": "Sambalpur",
+    "state": "Odisha",
+    "rank": 150,
+    "fees": "₹15,50,000",
+    "courses": ["MBA"],
+    "exams": ["CAT"],
+    "website": "https://iimsambalpur.ac.in"
+  }  ,
+  {
+    "name": "Tata Institute of Social Sciences (TISS)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 151,
+    "fees": "₹80,000",
+    "courses": ["BA", "MA", "MSW", "Public Policy"],
+    "exams": ["CUET PG"],
+    "website": "https://www.tiss.edu"
+  },
+  {
+    "name": "Anna University",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 152,
+    "fees": "₹60,000",
+    "courses": ["B.Tech", "M.Tech", "BSc"],
+    "exams": ["TNEA", "JEE Main"],
+    "website": "https://www.annauniv.edu"
+  },
+  {
+    "name": "Visvesvaraya Technological University (VTU)",
+    "city": "Belagavi",
+    "state": "Karnataka",
+    "rank": 153,
+    "fees": "₹55,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["KCET"],
+    "website": "https://vtu.ac.in"
+  },
+  {
+    "name": "Punjab Engineering College (PEC)",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "rank": 154,
+    "fees": "₹1,40,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://pec.ac.in"
+  },
+  {
+    "name": "Hindustan Institute of Technology and Science",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 155,
+    "fees": "₹2,40,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["HITSEEE", "JEE Main"],
+    "website": "https://hindustanuniv.ac.in"
+  },
+  {
+    "name": "SRM University Delhi-NCR",
+    "city": "Sonepat",
+    "state": "Haryana",
+    "rank": 156,
+    "fees": "₹2,80,000",
+    "courses": ["B.Tech", "Law", "BSc"],
+    "exams": ["SRMJEEE"],
+    "website": "https://srmuniversity.ac.in"
+  },
+  {
+    "name": "ICFAI University Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 157,
+    "fees": "₹2,20,000",
+    "courses": ["B.Tech", "MBA"],
+    "exams": ["ICFAIAT"],
+    "website": "https://www.ifheindia.org"
+  },
+  {
+    "name": "Nirma University",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rank": 158,
+    "fees": "₹2,00,000",
+    "courses": ["B.Tech", "MBA", "Law"],
+    "exams": ["JEE Main", "GUJCET"],
+    "website": "https://www.nirmauni.ac.in"
+  },
+  {
+    "name": "Galgotias University",
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "rank": 159,
+    "fees": "₹1,45,000",
+    "courses": ["B.Tech", "MBA", "Law"],
+    "exams": ["JEE Main", "CUET"],
+    "website": "https://www.galgotiasuniversity.edu.in"
+  },
+  {
+    "name": "Bennett University",
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "rank": 160,
+    "fees": "₹3,75,000",
+    "courses": ["B.Tech", "BBA", "MBA"],
+    "exams": ["JEE Main", "SAT"],
+    "website": "https://www.bennett.edu.in"
+  },
+  {
+    "name": "GITAM University",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "rank": 161,
+    "fees": "₹2,90,000",
+    "courses": ["B.Tech", "MBA", "Law"],
+    "exams": ["GITAM GAT"],
+    "website": "https://www.gitam.edu"
+  },
+  {
+    "name": "Vels Institute of Science, Technology & Advanced Studies",
+       "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rank": 162,
+    "fees": "₹1,60,000",
+    "courses": ["B.Tech", "Pharmacy", "MBA"],
+    "exams": ["VEE"],
+    "website": "https://www.velsuniv.ac.in"
+  },
+  {
+    "name": "D.Y. Patil College of Engineering",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 163,
+    "fees": "₹1,45,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["MHT CET"],
+    "website": "https://www.dypcoeakurdi.ac.in"
+  },
+  {
+    "name": "University of Rajasthan",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rank": 164,
+    "fees": "₹18,000",
+    "courses": ["BA", "BSc", "MBA"],
+    "exams": ["CUET"],
+    "website": "https://www.uniraj.ac.in"
+  },
+  {
+    "name": "Goa University",
+    "city": "Taleigao",
+    "state": "Goa",
+    "rank": 165,
+    "fees": "₹22,000",
+    "courses": ["BA", "BSc"],
+    "exams": ["GCET"],
+    "website": "https://www.unigoa.ac.in"
+  },
+  {
+    "name": "Guru Nanak Dev University",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "rank": 166,
+    "fees": "₹25,000",
+    "courses": ["BA", "BSc", "MBA"],
+    "exams": ["CUET"],
+    "website": "https://www.gndu.ac.in"
+  },
+  {
+    "name": "Ranchi University",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "rank": 167,
+    "fees": "₹10,000",
+    "courses": ["BA", "BSc"],
+    "exams": ["CUET"],
+    "website": "https://www.ranchiuniversity.ac.in"
+  },
+  {
+    "name": "Patna University",
+    "city": "Patna",
+    "state": "Bihar",
+    "rank": 168,
+    "fees": "₹15,000",
+    "courses": ["BA", "BSc"],
+    "exams": ["CUET"],
+    "website": "https://www.patnauniversity.ac.in"
+  },
+  {
+    "name": "Maharaja Sayajirao University of Baroda",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "rank": 169,
+    "fees": "₹20,000",
+    "courses": ["Arts", "Science", "Commerce"],
+    "exams": ["GUJCET"],
+    "website": "https://msubaroda.ac.in"
+  },
+  {
+    "name": "University of Kashmir",
+    "city": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "rank": 170,
+    "fees": "₹12,000",
+    "courses": ["BA", "BSc", "MA"],
+    "exams": ["CUET"],
+    "website": "https://www.kashmiruniversity.net"
+  }  ,
+  {
+    "name": "National Law School of India University (NLSIU)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 171,
+    "fees": "₹2,75,000",
+    "courses": ["BA LLB", "LLM"],
+    "exams": ["CLAT"],
+    "website": "https://www.nls.ac.in"
+  },
+  {
+    "name": "National Academy of Legal Studies and Research (NALSAR)",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rank": 172,
+    "fees": "₹2,60,000",
+    "courses": ["BA LLB", "LLM"],
+    "exams": ["CLAT"],
+    "website": "https://www.nalsar.ac.in"
+  },
+  {
+    "name": "National Law University Delhi (NLU Delhi)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 173,
+    "fees": "₹2,90,000",
+    "courses": ["BA LLB", "LLM"],
+    "exams": ["AILET"],
+    "website": "https://nludelhi.ac.in"
+  },
+  {
+    "name": "Gujarat National Law University (GNLU)",
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "rank": 174,
+    "fees": "₹2,40,000",
+    "courses": ["BA LLB", "LLM"],
+    "exams": ["CLAT"],
+    "website": "https://www.gnlu.ac.in"
+  },
+  {
+    "name": "National Law University Jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "rank": 175,
+    "fees": "₹2,30,000",
+    "courses": ["BA LLB", "LLM"],
+    "exams": ["CLAT"],
+    "website": "https://nlujodhpur.ac.in"
+  },
+  {
+    "name": "Indian Agricultural Research Institute (IARI)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 176,
+    "fees": "₹45,000",
+    "courses": ["Agriculture", "Biotech"],
+    "exams": ["ICAR"],
+    "website": "https://www.iari.res.in"
+  },
+  {
+    "name": "Punjab Agricultural University",
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "rank": 177,
+    "fees": "₹38,000",
+    "courses": ["BSc Agriculture", "Biotech"],
+    "exams": ["ICAR"],
+    "website": "https://www.pau.edu"
+  },
+  {
+    "name": "Tamil Nadu Agricultural University",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "rank": 178,
+    "fees": "₹40,000",
+    "courses": ["BSc Agriculture"],
+    "exams": ["TNAU Entrance"],
+    "website": "https://tnau.ac.in"
+  },
+  {
+    "name": "Govind Ballabh Pant University of Agriculture",
+    "city": "Pantnagar",
+    "state": "Uttarakhand",
+    "rank": 179,
+    "fees": "₹32,000",
+    "courses": ["Agriculture", "Veterinary"],
+    "exams": ["ICAR"],
+    "website": "https://www.gbpuat.ac.in"
+  },
+  {
+    "name": "Indian Institute of Science Education and Research (IISER Pune)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 180,
+    "fees": "₹70,000",
+    "courses": ["BS-MS", "PhD"],
+    "exams": ["IISER Aptitude Test"],
+    "website": "https://www.iiserpune.ac.in"
+  },
+  {
+    "name": "Indian Institute of Science Education and Research (IISER Bhopal)",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "rank": 181,
+    "fees": "₹65,000",
+    "courses": ["BS-MS", "PhD"],
+    "exams": ["IISER Aptitude Test"],
+    "website": "https://www.iiserb.ac.in"
+  },
+  {
+    "name": "National Institute of Fashion Technology (NIFT Delhi)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 182,
+    "fees": "₹2,50,000",
+    "courses": ["Fashion Design", "Textile"],
+    "exams": ["NIFT Entrance"],
+    "website": "https://nift.ac.in"
+  },
+  {
+    "name": "Film and Television Institute of India (FTII)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 183,
+    "fees": "₹1,80,000",
+    "courses": ["Acting", "Direction", "Camera"],
+    "exams": ["FTII Entrance"],
+    "website": "https://www.ftii.ac.in"
+  },
+  {
+    "name": "National Institute of Design (NID Ahmedabad)",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rank": 184,
+    "fees": "₹2,40,000",
+    "courses": ["Design", "Animation"],
+    "exams": ["NID DAT"],
+    "website": "https://www.nid.edu"
+  },
+  {
+    "name": "HBTU Kanpur",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "rank": 185,
+    "fees": "₹1,30,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main"],
+    "website": "http://hbtu.ac.in"
+  },
+  {
+    "name": "COEP Technological University",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rank": 186,
+    "fees": "₹90,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["MHT CET"],
+    "website": "https://www.coeptech.ac.in"
+  },
+  {
+    "name": "College of Engineering Trivandrum (CET)",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "rank": 187,
+    "fees": "₹85,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["KEAM"],
+    "website": "https://www.cet.ac.in"
+  },
+  {
+    "name": "Jabalpur Engineering College",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "rank": 188,
+    "fees": "₹65,000",
+    "courses": ["B.Tech", "M.Tech"],
+    "exams": ["JEE Main"],
+    "website": "http://jecjabalpur.ac.in"
+  },
+  {
+    "name": "College of Engineering Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "rank": 189,
+    "fees": "₹95,000",
+    "courses": ["B.Tech"],
+    "exams": ["OJEE", "JEE Main"],
+    "website": "https://www.ceb.ac.in"
+  },
+  {
+    "name": "Maharaja Agrasen Institute of Technology (MAIT)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rank": 190,
+    "fees": "₹1,40,000",
+    "courses": ["B.Tech"],
+    "exams": ["JEE Main"],
+    "website": "https://mait.ac.in"
+  },
+  {
+    "name": "Atria Institute of Technology",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rank": 191,
+    "fees": "₹1,45,000",
+    "courses": ["B.Tech"],
+    "exams": ["KCET", "COMEDK"],
+    "website": "https://atria.edu"
   }
 ]
+
+
+
+
+
+
+

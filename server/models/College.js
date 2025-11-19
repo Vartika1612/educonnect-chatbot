@@ -5,7 +5,7 @@ const CollegeSchema = new mongoose.Schema({
   city: String,
   state: String,
   rank: Number,
-  fees: Number,
+  fees: String,
   exams: [String],
   courses: [String],
   website: String
