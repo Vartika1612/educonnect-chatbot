@@ -1,0 +1,32 @@
+[
+  {
+    "name": "IIT Bombay",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rank": 1,
+    "fees": 250000,
+    "exams": ["JEE Advanced"],
+    "courses": ["B.Tech", "M.Tech", "PhD"],
+    "website": "http://www.iitb.ac.in"
+  },
+  {
+    "name": "Delhi University",
+    "city": "Delhi",
+    "state": "Delhi",
+    "rank": 10,
+    "fees": 60000,
+    "exams": ["CUET"],
+    "courses": ["BA", "BSc", "BCom", "MA", "PhD"],
+    "website": "http://www.du.ac.in"
+  },
+  {
+    "name": "BITS Pilani",
+    "city": "Pilani",
+    "state": "Rajasthan",
+    "rank": 15,
+    "fees": 400000,
+    "exams": ["BITSAT"],
+    "courses": ["B.Tech", "M.Tech", "MBA"],
+    "website": "https://www.bits-pilani.ac.in"
+  }
+]
